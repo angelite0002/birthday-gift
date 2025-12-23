@@ -1,0 +1,70 @@
+body{
+    text-align: center;
+    color: whitesmoke;
+    background: aqua;
+    font-family: 'Happy Monkey',cursive;
+    text-shadow: 0px 0px 1px black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#sis-img{
+    height: 300px;
+    width: 300px;
+    border: 5px solid;
+    border-color: palevioletred;
+    border-radius: 150px;
+}
+h2, h3{
+    background-color: palevioletred;
+}
+#bdy-date{
+    background: #EFB0C9;
+    padding: 5px, 10px;
+    border-radius: 5px;
+    margin:5px 0 10px 0;
+}
+#bdy-age{
+    margin: 0;
+    background: #EFB0C9;
+    padding: 5px, 10px;
+    border-radius: 5px;
+}
+.gift-section{
+    margin-top: 50px;
+    background-color: aqua;
+}
+.gift-title{
+    margin-bottom: 10px;
+    background-color: aqua;
+}
+.gift-hint{
+    margin-top: 0;
+    background-color: aqua;
+}
+.gift-img{
+    width: 400px;
+    height: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+    background-image: url("https://psdgraphics.com/wp-content/uploads/2016/06/gift-box-cover.jpg");
+    background-size: cover;
+}
+#gift-img-happy:hover{
+    background-image: url("C:/Users/mylap/Downloads/Happy Fresh Prince Of Bel Air GIF.gif");
+}
+#gift-img-hot:hover{
+    background-image: url("C:/Users/mylap/Downloads/Devil Attitude GIF.gif");
+}
+#gift-img-one:hover{
+    background-image: url("C:/Users/mylap/Downloads/Well Done Applause GIF by Zypto (1).gif");
+}
+#gift-img-attitude:hover{
+    background-image: url("C:/Users/mylap/Downloads/black widow GIF.gif");
+}
+#gift-img-cheers{
+    height: 200px;
+}
+#gift-img-cheers:hover{
+    background-image: url("C:/Users/mylap/Downloads/Rhyming Leonardo Dicaprio GIF (1).gif");
+}
